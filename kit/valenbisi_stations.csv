@@ -6,7 +6,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 5,Plaza Poeta Llorente,La Xerea,Ciutat Vella,-0.37114,39.4769,0,15,15
 6,Guillem de Castro - San Pedro Pascual,El Botanic,Extramurs,-0.38408,39.4728,2,11,15
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,0,19,19
-8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,0,9,9
+8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,1,8,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,6,19,25
 10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,5,10,15
 11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,0,27,27
@@ -39,7 +39,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,6,9,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,16,2,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,26,26
-41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,14,6,20
+41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,15,5,20
 42,Av. de la Plata (Museo Fallero),Montolivet,Quatre Carreres,-0.35866,39.45878,5,15,20
 43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,17,3,20
 44,Antigua: General Urrutia - Av. de la Plata,Na Rovella,Quatre Carreres,-0.36301,39.45643,8,10,19
@@ -53,7 +53,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,17,8,25
 53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,15,10,25
 54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,15,5,20
-55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,21,3,25
+55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,20,4,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,6,9,15
 57,Alameda - Pintor Monleón,Mestalla,El Pla del Real,-0.35826,39.46448,8,11,20
 58,Plaza España,La Roqueta,Extramurs,-0.38159,39.46622,2,17,20
@@ -147,13 +147,13 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 146,Av. Campanar (La Fe),Campanar,Campanar,-0.39116,39.48474,1,29,30
 147,Pie de la Cruz - Rejas,El Mercat,Ciutat Vella,-0.38021,39.4732,1,14,15
 148,C/Xàtiva 30-32,Russafa,L'Eixample,-0.37538,39.46715,0,35,35
-149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,3,17,20
+149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,4,16,20
 151,Jerónimo Monsoriu - Alcalde Cano Coloma,Aiora,Camins al Grau,-0.33712,39.46467,11,8,20
 152,Reina Doña María - Cádiz,Russafa,L'Eixample,-0.37271,39.46093,1,14,15
 153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,9,15,24
 154,Pescadores - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32955,39.46988,15,0,15
 155,Salamanca - Reina Doña Germana,La Gran Via,L'Eixample,-0.36308,39.46495,3,14,20
-156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,4,7,15
+156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,3,8,15
 157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,5,15,20
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,6,9,15
 159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,12,3,17
@@ -206,7 +206,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 206,Periodista Gil Sumbiela - Poeta Serrano Clavero,Benicalap,Benicalap,-0.38901,39.49271,0,15,15
 207,"Giorgeta, 64",La Raiosa,Jesús,-0.38191,39.45539,12,3,15
 208,Carteros - Mossen Febrer,La Creu Coberta,Jesús,-0.38858,39.45169,20,0,20
-209,Gaspar Aguilar - Músico Penella,L'Hort de Senabre,Jesús,-0.39328,39.4519,12,5,17
+209,Gaspar Aguilar - Músico Penella,L'Hort de Senabre,Jesús,-0.39328,39.4519,13,4,17
 210,Campos Crespo - Juan de Garay,Favara,Patraix,-0.39672,39.45555,4,11,15
 211,Fray Junípero Serra - Vall d'Uixó,Safranar,Patraix,-0.39776,39.45873,2,13,15
 212,Fray Juanípero Serra - Torrente,Vara de Quart,Patraix,-0.4004,39.46148,5,10,15
