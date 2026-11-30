@@ -63,8 +63,8 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 075,La Llum,L'Olivereta,0.175,1,20,7,6,3,1.92,2.6,Low
 044,Sant Pau,Campanar,3.902,11,203,25,25,6,11.86,3.9,Low
 033,La Petxina,Extramurs,0.497,3,51,11,14,10,2.97,2.8,Low
-041,Campanar,Campanar,0.989,8,175,3,32,14,7.21,3.7,Low
-042,Les Tendetes,Campanar,0.258,1,20,2,7,6,2.62,2.7,Low
+041,Campanar,Campanar,0.989,8,175,4,32,14,7.21,3.7,Low
+042,Les Tendetes,Campanar,0.258,1,20,1,7,6,2.62,2.7,Low
 095,Cami Real,Jesús,1.478,2,35,22,10,6,4.38,3,Low
 085,Favara,Patraix,0.28,2,35,24,4,3,0,2.8,Low
 082,Sant Isidre,Patraix,0.495,4,65,38,10,3,3.42,3,Low
