@@ -3,7 +3,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 104,La Fonteta S.Lluis,Quatre Carreres,0.239,2,30,21,8,3,0.02,2.5,Medium
 175,Rafalell-Vistabella,Pobles del Nord,2.129,0,0,0,0,0,0,,
 142,Cami de Vera,Benimaclet,0.828,2,30,29,1,1,2.48,2.9,Low
-181,Benimamet,Pobles de l'Oest,1.479,2,25,10,21,1,1.59,,
+181,Benimamet,Pobles de l'Oest,1.479,2,25,11,21,1,1.59,,
 182,Beniferri,Pobles de l'Oest,0.535,2,35,14,3,2,1.7,,
 195,El Palmar,Pobles del Sud,36.922,0,0,0,8,2,0,,
 194,El Saler,Pobles del Sud,8.24,0,0,0,11,2,9.22,,
@@ -18,7 +18,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 043,El Calvari,Campanar,0.094,1,20,10,4,5,1.77,1.9,High
 052,Morvedre,La Saïdia,0.429,2,30,4,13,9,3.41,2.3,High
 053,Trinitat,La Saïdia,0.596,4,75,27,10,13,4.7,2.8,Low
-013,El Carme,Ciutat Vella,0.384,5,100,10,4,3,1.95,3.2,Low
+013,El Carme,Ciutat Vella,0.384,5,100,9,4,3,1.95,3.2,Low
 031,El Botanic,Extramurs,0.37,2,31,2,7,10,3.62,3,Low
 061,Exposicio,El Pla del Real,0.382,4,125,3,11,14,4.7,2.9,Low
 012,La Xerea,Ciutat Vella,0.312,3,60,0,6,17,2.64,3,Low
@@ -35,7 +35,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 103,Malilla,Quatre Carreres,2.508,7,155,78,32,5,9.41,3.3,Low
 063,Jaume Roig,El Pla del Real,0.187,1,20,14,7,9,0.7,2.6,Low
 141,Benimaclet,Benimaclet,0.752,5,89,75,19,8,5.1,3.1,Low
-064,Ciutat Universitaria,El Pla del Real,0.274,5,136,10,10,11,3.38,3,Low
+064,Ciutat Universitaria,El Pla del Real,0.274,5,136,9,10,11,3.38,3,Low
 161,Benicalap,Benicalap,1.721,11,199,63,36,10,12.76,3.4,Low
 055,Sant Antoni,La Saïdia,0.25,1,20,17,5,5,0.66,2.6,Low
 062,Mestalla,El Pla del Real,0.844,6,125,16,28,15,10.08,3.2,Low
@@ -53,12 +53,12 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 111,El Grau,Poblats Marítims,5.234,3,54,41,15,7,4.66,2.6,Low
 021,Russafa,L'Eixample,0.877,7,139,40,28,12,13.88,3.3,Low
 023,La Gran Via,L'Eixample,0.467,6,116,13,17,11,3.38,2.9,Low
-101,Montolivet,Quatre Carreres,0.475,5,98,75,23,11,2.69,2.3,High
+101,Montolivet,Quatre Carreres,0.475,5,98,76,23,11,2.69,2.3,High
 074,La Fontsanta,L'Olivereta,0.323,3,58,2,14,7,2.55,2.5,Medium
 083,Vara de Quart,Patraix,1.035,4,70,32,13,5,4.14,2.9,Low
-081,Patraix,Patraix,0.622,3,45,16,20,9,7.13,2.9,Low
+081,Patraix,Patraix,0.622,3,45,15,20,9,7.13,2.9,Low
 073,Tres Forques,L'Olivereta,0.527,3,45,19,11,6,3.95,2.5,Medium
-071,Nou Moles,L'Olivereta,0.74,8,146,28,19,9,5.42,2.6,Low
+071,Nou Moles,L'Olivereta,0.74,8,146,27,19,9,5.42,2.6,Low
 072,Soternes,L'Olivereta,0.225,1,15,2,5,5,0,2.2,High
 075,La Llum,L'Olivereta,0.175,1,20,10,6,3,1.92,2.6,Low
 044,Sant Pau,Campanar,3.902,11,203,36,25,6,11.86,3.9,Low
