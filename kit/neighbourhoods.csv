@@ -8,13 +8,13 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 195,El Palmar,Pobles del Sud,36.922,0,0,0,8,2,0,,
 194,El Saler,Pobles del Sud,8.24,0,0,0,11,2,9.22,,
 196,El Perellonet,Pobles del Sud,4.92,0,0,0,17,1,0,,
-162,Ciutat Fallera,Benicalap,0.498,2,31,9,6,2,0.43,2.3,High
+162,Ciutat Fallera,Benicalap,0.498,2,31,10,6,2,0.43,2.3,High
 173,Carpesa,Pobles del Nord,2.259,0,0,0,6,1,0,,
 177,Borboto,Pobles del Nord,1.422,0,0,0,3,1,0,,
 171,Benifaraig,Pobles del Nord,1.424,0,0,0,8,1,0,,
 152,Torrefiel,Rascanya,0.701,6,95,71,27,7,3.71,3,Low
 054,Tormos,La Saïdia,0.28,2,40,31,6,6,1.73,2.6,Low
-051,Marxalenes,La Saïdia,0.391,4,79,38,13,12,3.73,2.4,Medium
+051,Marxalenes,La Saïdia,0.391,4,79,39,13,12,3.73,2.4,Medium
 043,El Calvari,Campanar,0.094,1,20,17,4,5,1.77,1.9,High
 052,Morvedre,La Saïdia,0.429,2,30,28,13,9,3.41,2.3,High
 053,Trinitat,La Saïdia,0.596,4,75,39,10,13,4.7,2.8,Low
@@ -68,7 +68,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 095,Cami Real,Jesús,1.478,2,35,24,10,6,4.38,3,Low
 085,Favara,Patraix,0.28,2,35,5,4,3,0,2.8,Low
 082,Sant Isidre,Patraix,0.495,4,65,15,10,3,3.42,3,Low
-092,L'Hort de Senabre,Jesús,0.427,1,17,10,12,7,1.39,2.5,Medium
+092,L'Hort de Senabre,Jesús,0.427,1,17,11,12,7,1.39,2.5,Medium
 124,Cami Fondo,Camins al Grau,0.159,1,19,11,8,4,0,2.5,Medium
 105,Na Rovella,Quatre Carreres,0.537,3,49,26,15,5,2.61,2.5,Medium
 125,Penya-Roja,Camins al Grau,0.908,6,125,45,25,7,10.15,3.4,Low
