@@ -2,7 +2,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 1,C/GUILLEM DE CASTRO esquina con C/NA JORDANA,El Carme,Ciutat Vella,-0.38293,39.48004,6,19,25
 2,Salvador Giner - C. Museo,El Carme,Ciutat Vella,-0.37975,39.47989,1,14,15
 3,Plaza del Musico López Chavarri,El Carme,Ciutat Vella,-0.38029,39.47684,3,16,20
-4,Plaza de la Virgen - Bailía,La Seu,Ciutat Vella,-0.37534,39.47675,0,24,25
+4,Plaza de la Virgen - Bailía,La Seu,Ciutat Vella,-0.37534,39.47675,1,23,25
 5,Plaza Poeta Llorente,La Xerea,Ciutat Vella,-0.37114,39.4769,0,15,15
 6,Guillem de Castro - San Pedro Pascual,El Botanic,Extramurs,-0.38408,39.4728,10,5,15
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,1,18,19
@@ -30,7 +30,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 29,Plaza América - Cirilo Amorós - Sorní,El Pla del Remei,L'Eixample,-0.3653,39.47011,6,14,20
 30,Cirilo Amorós - Jorge Juan (Mercado Colón),El Pla del Remei,L'Eixample,-0.3685,39.4686,9,10,20
 31,Salamanca - Conde Altea,La Gran Via,L'Eixample,-0.36503,39.46737,4,11,19
-32,Conde Altea - Almirante Cadarso,La Gran Via,L'Eixample,-0.36825,39.46601,10,4,20
+32,Conde Altea - Almirante Cadarso,La Gran Via,L'Eixample,-0.36825,39.46601,9,5,20
 33,Germanías - Ruzafa,Russafa,L'Eixample,-0.37399,39.46482,0,20,20
 34,Regne de Valencia - Doctor Sumsi,La Gran Via,L'Eixample,-0.36996,39.46412,4,13,17
 35,Regne de Valencia - Almirante Cadarso,La Gran Via,L'Eixample,-0.36699,39.46375,3,7,20
@@ -40,7 +40,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,18,0,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,25,26
 41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,13,7,20
-42,Av. de la Plata (Museo Fallero),Montolivet,Quatre Carreres,-0.35866,39.45878,11,9,20
+42,Av. de la Plata (Museo Fallero),Montolivet,Quatre Carreres,-0.35866,39.45878,12,8,20
 43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,18,2,20
 44,Antigua: General Urrutia - Av. de la Plata,Na Rovella,Quatre Carreres,-0.36301,39.45643,6,12,19
 45,Hermanos Maristas - Amado Granel (Ant. General Urrutia),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.36186,39.45382,14,1,15
@@ -50,9 +50,9 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 49,Ricardo Muñoz Suay - María José Victoria Fuster (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35711,39.45299,1,24,25
 50,Autopista del Saler - Antonio Ferrandis (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35286,39.45332,0,40,40
 51,Moreras (Oceanográfico),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.34723,39.45218,6,14,20
-52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,11,14,25
+52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,12,13,25
 53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,0,25,25
-54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,4,15,20
+54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,3,16,20
 55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,24,1,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,14,1,15
 57,Alameda - Pintor Monleón,Mestalla,El Pla del Real,-0.35826,39.46448,20,0,20
@@ -125,7 +125,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 124,Azagador de Alboraya - Dolores Marqués,Benimaclet,Benimaclet,-0.36196,39.4885,9,16,25
 125,"Masquefa, 42 - 44",Cami de Vera,Benimaclet,-0.35862,39.48969,7,8,15
 126,Alfahuir - José Chabas Bordehore,Sant Llorens,Rascanya,-0.3601,39.4931,17,2,20
-127,Alfahuir - Duque de Mandas,Sant Llorens,Rascanya,-0.36445,39.49059,17,3,20
+127,Alfahuir - Duque de Mandas,Sant Llorens,Rascanya,-0.36445,39.49059,16,4,20
 128,Alfahuir - Peñiscola,Els Orriols,Rascanya,-0.36754,39.48877,12,13,25
 129,Almazora - Benimuslem,Trinitat,La Saïdia,-0.36995,39.48598,12,6,20
 130,Convento Carmelitas - Alboraya,Trinitat,La Saïdia,-0.37021,39.48324,4,11,15
@@ -161,7 +161,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,15,0,15
 162,Armada Española - Mariano Cuber,Cabanyal-Canyamelar,Poblats Marítims,-0.3298,39.4636,18,0,19
 163,Paseo Neptuno 32-34,Cabanyal-Canyamelar,Poblats Marítims,-0.3234,39.46444,4,16,20
-164,Pavía - Columbretes,Cabanyal-Canyamelar,Poblats Marítims,-0.32463,39.46846,7,10,17
+164,Pavía - Columbretes,Cabanyal-Canyamelar,Poblats Marítims,-0.32463,39.46846,6,11,17
 165,Pavía - Espadán,Cabanyal-Canyamelar,Poblats Marítims,-0.32457,39.47141,13,6,20
 166,Don Vicente Guillot - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32881,39.47335,15,0,15
 167,Pavía - Acequia de la Cadena,La Malva-Rosa,Poblats Marítims,-0.32461,39.47491,18,2,20
@@ -188,7 +188,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 188,Hospital Nueva Fe (consultas externas),Malilla,Quatre Carreres,-0.37516,39.44462,11,29,40
 189,Hospital Nueva Fe (administración),Malilla,Quatre Carreres,-0.37707,39.44478,1,29,30
 190,Cra. Malilla - Bulevar Sur,Malilla,Quatre Carreres,-0.38002,39.44653,9,6,15
-191,Esparraguera - Cra. Malilla,Malilla,Quatre Carreres,-0.37887,39.45033,10,5,15
+191,Esparraguera - Cra. Malilla,Malilla,Quatre Carreres,-0.37887,39.45033,11,4,15
 192,Cra. Malilla - Oltá,Malilla,Quatre Carreres,-0.37871,39.45264,11,8,20
 193,Uruguay - Carteros,La Raiosa,Jesús,-0.38672,39.45515,10,9,20
 194,Estación AVE Joaquín Sorolla,Arrancapins,Extramurs,-0.3818,39.46077,8,32,40
@@ -231,13 +231,13 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 231,Alcañiz - Cambrils,Torrefiel,Rascanya,-0.37862,39.49507,15,0,15
 232,San Vicente Paul - Santiago Rusiñol,Sant Llorens,Rascanya,-0.36575,39.49464,15,0,15
 233,San Juan Bosco - Santiago Rusiñol,Els Orriols,Rascanya,-0.36944,39.49716,9,6,15
-234,Plaza Músico Espí,Torrefiel,Rascanya,-0.37364,39.4965,3,12,15
+234,Plaza Músico Espí,Torrefiel,Rascanya,-0.37364,39.4965,4,11,15
 235,Conde Torrefiel - Cecilio Plá,Torrefiel,Rascanya,-0.3772,39.49805,11,4,15
 236,Rio Segre - Rafael Company,Benicalap,Benicalap,-0.38228,39.49507,2,13,15
 237,Levante U.D. - Ecuador,Benicalap,Benicalap,-0.39104,39.49476,1,14,15
 238,San Jose Artesano - Francisco Morote Greus,Ciutat Fallera,Benicalap,-0.39438,39.49745,10,5,15
 239,Florista - T4 (Palau de Congressos),Beniferri,Pobles de l'Oest,-0.39996,39.49699,4,16,20
-240,Camp del Turia - Corts Valencianes,Benicalap,Benicalap,-0.40155,39.495,8,12,20
+240,Camp del Turia - Corts Valencianes,Benicalap,Benicalap,-0.40155,39.495,7,13,20
 241,La Vall d'Albaida - Corts Valencianes,Sant Pau,Campanar,-0.40189,39.49298,0,15,15
 242,La Safor - Maestro Rodrigo,Sant Pau,Campanar,-0.4042,39.48791,5,10,15
 243,Albacete - Maluquer,Arrancapins,Extramurs,-0.38454,39.46282,4,14,18
