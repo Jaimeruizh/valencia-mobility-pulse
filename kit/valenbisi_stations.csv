@@ -2,14 +2,14 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 1,C/GUILLEM DE CASTRO esquina con C/NA JORDANA,El Carme,Ciutat Vella,-0.38293,39.48004,3,22,25
 2,Salvador Giner - C. Museo,El Carme,Ciutat Vella,-0.37975,39.47989,4,11,15
 3,Plaza del Musico López Chavarri,El Carme,Ciutat Vella,-0.38029,39.47684,5,14,20
-4,Plaza de la Virgen - Bailía,La Seu,Ciutat Vella,-0.37534,39.47675,8,16,25
+4,Plaza de la Virgen - Bailía,La Seu,Ciutat Vella,-0.37534,39.47675,7,17,25
 5,Plaza Poeta Llorente,La Xerea,Ciutat Vella,-0.37114,39.4769,2,13,15
 6,Guillem de Castro - San Pedro Pascual,El Botanic,Extramurs,-0.38408,39.4728,0,15,15
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,9,10,19
 8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,2,7,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,7,18,25
 10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,4,11,15
-11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,6,21,27
+11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,5,22,27
 12,Calle Salvá - Calle Poeta Querol (Antigua ubicación MINYANA),La Xerea,Ciutat Vella,-0.37401,39.47197,5,15,20
 13,Alfonso el Magnánimo - Nave,Sant Francesc,Ciutat Vella,-0.37087,39.47206,6,17,24
 14,Huesca - Barón de Cárcer,Sant Francesc,Ciutat Vella,-0.37972,39.46897,0,20,20
@@ -26,7 +26,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 25,"Alberique, 18 (Abastos)",Arrancapins,Extramurs,-0.38861,39.46773,0,23,23
 26,San José de Calasanz - Salas Quiroga,Arrancapins,Extramurs,-0.38586,39.46634,1,14,15
 27,San Vicente Martir - Doctor Vilá Barberá,Arrancapins,Extramurs,-0.38185,39.46336,2,18,20
-28,Navarro Reverter - Grabador Esteve,El Pla del Remei,L'Eixample,-0.36775,39.47158,6,22,29
+28,Navarro Reverter - Grabador Esteve,El Pla del Remei,L'Eixample,-0.36775,39.47158,4,24,29
 29,Plaza América - Cirilo Amorós - Sorní,El Pla del Remei,L'Eixample,-0.3653,39.47011,15,5,20
 30,Cirilo Amorós - Jorge Juan (Mercado Colón),El Pla del Remei,L'Eixample,-0.3685,39.4686,15,4,20
 31,Salamanca - Conde Altea,La Gran Via,L'Eixample,-0.36503,39.46737,12,3,19
@@ -35,8 +35,8 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 34,Regne de Valencia - Doctor Sumsi,La Gran Via,L'Eixample,-0.36996,39.46412,0,17,17
 35,Regne de Valencia - Almirante Cadarso,La Gran Via,L'Eixample,-0.36699,39.46375,7,3,20
 36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,16,9,25
-37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,14,4,20
-38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,8,7,15
+37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,15,4,20
+38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,7,8,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,14,4,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,25,26
 41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,20,0,20
@@ -48,11 +48,11 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 47,Autopista del Saler - Puente Monteolivete,Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35542,39.45651,0,0,20
 48,Antonio Ferrandis - General Urrutia,Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35855,39.45081,5,14,20
 49,Ricardo Muñoz Suay - María José Victoria Fuster (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35711,39.45299,2,23,25
-50,Autopista del Saler - Antonio Ferrandis (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35286,39.45332,4,34,40
+50,Autopista del Saler - Antonio Ferrandis (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35286,39.45332,3,35,40
 51,Moreras (Oceanográfico),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.34723,39.45218,18,2,20
 52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,4,21,25
 53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,0,25,25
-54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,2,17,20
+54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,1,18,20
 55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,1,24,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,0,15,15
 57,Alameda - Pintor Monleón,Mestalla,El Pla del Real,-0.35826,39.46448,7,13,20
@@ -62,7 +62,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 61,Vicent Vidal - Pintor Maella,La Creu del Grau,Camins al Grau,-0.34783,39.46129,9,10,20
 62,Menorca - Baleares,La Creu del Grau,Camins al Grau,-0.34215,39.45981,1,19,20
 63,Av Puerto 19 (Telefónica),Mestalla,El Pla del Real,-0.35841,39.46778,17,3,20
-64,Av. Puerto 61-63,Albors,Camins al Grau,-0.3542,39.46652,20,0,20
+64,Av. Puerto 61-63,Albors,Camins al Grau,-0.3542,39.46652,19,1,20
 65,Av. Puerto - Doctor Manuel Candela,Aiora,Camins al Grau,-0.35084,39.46552,16,3,19
 66,Guillem de Anglesola - Av. Puerto,Aiora,Camins al Grau,-0.34626,39.46427,23,1,25
 67,Juan Verdeguer - Toneleros,El Grau,Poblats Marítims,-0.3368,39.45886,9,5,14
@@ -76,13 +76,13 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 75,República Argentina - Campoamor,L'Amistat,Algirós,-0.3517,39.47211,23,1,25
 76,Campoamor - Músico Ginés,Ciutat Jardi,Algirós,-0.34346,39.47008,19,0,19
 77,Molinell - Calderón de la Barca,Trinitat,La Saïdia,-0.36567,39.48497,14,6,20
-78,Aragón - Vicente Sancho Tello,Mestalla,El Pla del Real,-0.35869,39.46995,20,0,20
+78,Aragón - Vicente Sancho Tello,Mestalla,El Pla del Real,-0.35869,39.46995,19,1,20
 79,Aragón - Ernesto Ferrer,Mestalla,El Pla del Real,-0.35724,39.47278,20,0,20
-80,Amadeo de Saboya (frente Ayuntamiento),Mestalla,El Pla del Real,-0.3623,39.47374,18,7,25
+80,Amadeo de Saboya (frente Ayuntamiento),Mestalla,El Pla del Real,-0.3623,39.47374,17,8,25
 81,Micer Mascó - Rodriguez Fornos,Exposicio,El Pla del Real,-0.36098,39.47513,15,5,20
 82,Guillem de Castro (Torres de Quart),El Carme,Ciutat Vella,-0.38391,39.47606,4,10,15
 83,General Elio - Llano del Real,Exposicio,El Pla del Real,-0.36697,39.47759,19,6,25
-84,"Serrería, 67",L'Illa Perduda,Algirós,-0.33523,39.46712,7,7,15
+84,"Serrería, 67",L'Illa Perduda,Algirós,-0.33523,39.46712,8,6,15
 85,Blasco Ibañez - Jaime Roig,Ciutat Universitaria,El Pla del Real,-0.36472,39.47946,4,19,23
 86,Gaspar Aguilar - Vicente Parra,Favara,Patraix,-0.39119,39.45524,15,5,20
 87,Blasco Ibañez - Doctor Gómez Ferrer (Clínico),Ciutat Universitaria,El Pla del Real,-0.36188,39.47852,5,23,33
@@ -114,7 +114,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 113,UPV Caminos,La Carrasca,Algirós,-0.34361,39.48128,0,38,38
 114,UPV Informática,La Carrasca,Algirós,-0.34659,39.4818,0,30,30
 115,Cataluña - Doctor Vicente Zaragozá,Benimaclet,Benimaclet,-0.35215,39.48156,7,9,16
-116,Doctor Vicente Zaragozá - Ramón Asensio,Benimaclet,Benimaclet,-0.35756,39.48325,7,8,15
+116,Doctor Vicente Zaragozá - Ramón Asensio,Benimaclet,Benimaclet,-0.35756,39.48325,8,7,15
 117,Gascó Oliag - Primado Reig,Ciutat Universitaria,El Pla del Real,-0.35707,39.47925,9,21,30
 118,Gómez Ferrer - Álvaro de Bazán,Ciutat Universitaria,El Pla del Real,-0.36042,39.48047,12,8,20
 119,Jaime Roig - Bachiller,Jaume Roig,El Pla del Real,-0.36323,39.48252,2,17,20
@@ -147,7 +147,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 146,Av. Campanar (La Fe),Campanar,Campanar,-0.39116,39.48474,1,29,30
 147,Pie de la Cruz - Rejas,El Mercat,Ciutat Vella,-0.38021,39.4732,0,15,15
 148,C/Xàtiva 30-32,Russafa,L'Eixample,-0.37538,39.46715,1,34,35
-149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,15,5,20
+149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,16,4,20
 151,Jerónimo Monsoriu - Alcalde Cano Coloma,Aiora,Camins al Grau,-0.33712,39.46467,18,1,20
 152,Reina Doña María - Cádiz,Russafa,L'Eixample,-0.37271,39.46093,0,15,15
 153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,3,21,24
@@ -156,14 +156,14 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,6,7,15
 157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,1,19,20
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,14,0,15
-159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,14,1,17
+159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,13,2,17
 160,José María de Haro - Justo y Pastor,L'Illa Perduda,Algirós,-0.33898,39.46734,20,0,20
 161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,9,6,15
 162,Armada Española - Mariano Cuber,Cabanyal-Canyamelar,Poblats Marítims,-0.3298,39.4636,8,9,19
 163,Paseo Neptuno 32-34,Cabanyal-Canyamelar,Poblats Marítims,-0.3234,39.46444,16,4,20
 164,Pavía - Columbretes,Cabanyal-Canyamelar,Poblats Marítims,-0.32463,39.46846,5,12,17
 165,Pavía - Espadán,Cabanyal-Canyamelar,Poblats Marítims,-0.32457,39.47141,13,6,20
-166,Don Vicente Guillot - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32881,39.47335,5,10,15
+166,Don Vicente Guillot - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32881,39.47335,6,9,15
 167,Pavía - Acequia de la Cadena,La Malva-Rosa,Poblats Marítims,-0.32461,39.47491,14,6,20
 168,Malvarrosa - Río Tajo,La Malva-Rosa,Poblats Marítims,-0.32789,39.47687,9,6,15
 169,Pavía (Instituto Isabel de Villena),La Malva-Rosa,Poblats Marítims,-0.32465,39.47879,15,3,20
@@ -175,7 +175,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 175,Juan XXIII - Domingo Gómez,Torrefiel,Rascanya,-0.38271,39.49259,7,8,15
 176,Cno. Moncada - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37885,39.49202,16,4,20
 177,Alcudia de Crespins - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37349,39.49355,13,0,15
-178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,17,3,20
+178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,19,1,20
 179,Av. de la Plata - Zapadores,Montolivet,Quatre Carreres,-0.36643,39.45547,17,5,23
 180,Doctor Waksman - Nieves,En Corts,Quatre Carreres,-0.37068,39.45602,20,0,20
 181,"Zapadores, 23",Montolivet,Quatre Carreres,-0.36819,39.458,6,9,15
@@ -192,12 +192,12 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 192,Cra. Malilla - Oltá,Malilla,Quatre Carreres,-0.37871,39.45264,10,9,20
 193,Uruguay - Carteros,La Raiosa,Jesús,-0.38672,39.45515,9,10,20
 194,Estación AVE Joaquín Sorolla,Arrancapins,Extramurs,-0.3818,39.46077,3,37,40
-195,Giorgeta - Roig de Corella,La Raiosa,Jesús,-0.38428,39.45938,9,7,16
+195,Giorgeta - Roig de Corella,La Raiosa,Jesús,-0.38428,39.45938,10,6,16
 196,Jerónimo Muñoz - Gaspar Aguilar,La Raiosa,Jesús,-0.38807,39.45958,12,0,15
 197,Fontanars dels Aforins - Jacinto Labaila,Safranar,Patraix,-0.39233,39.45818,2,13,15
 198,Fontanars dels Aforins - Vall d'Uixó,Safranar,Patraix,-0.39532,39.46088,2,18,20
 199,Beato Nicolás Factor - Convento de Jesús,Patraix,Patraix,-0.39156,39.46159,5,10,15
-200,Av. del Cid - Julián Peña,Nou Moles,L'Olivereta,-0.39321,39.46774,12,3,15
+200,Av. del Cid - Julián Peña,Nou Moles,L'Olivereta,-0.39321,39.46774,13,2,15
 201,Perez Galdós - Nou Moles,Nou Moles,L'Olivereta,-0.39367,39.47171,3,17,20
 202,Pechina - Teruel,La Petxina,Extramurs,-0.39333,39.47622,0,20,20
 203,Reina Violante - Escultor García Mas,Sant Pau,Campanar,-0.40118,39.48461,3,12,15
@@ -215,7 +215,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 215,Músico Ayllón - Francisco Dolz,Tres Forques,L'Olivereta,-0.39675,39.46567,6,9,15
 216,Av. del Cid - Burgos,Nou Moles,L'Olivereta,-0.39946,39.46916,10,7,17
 217,Pintor Stolz - Nueve de Octubre,Nou Moles,L'Olivereta,-0.4046,39.47033,2,23,25
-218,Olimpia Arozena Torres - Juan Bautista Vives,Nou Moles,L'Olivereta,-0.39738,39.47074,0,15,15
+218,Olimpia Arozena Torres - Juan Bautista Vives,Nou Moles,L'Olivereta,-0.39738,39.47074,1,14,15
 219,Castán Tobeñas - Rincon de Ademuz,Nou Moles,L'Olivereta,-0.40303,39.47266,6,12,18
 220,Castán Tobeñas - Patriques,Nou Moles,L'Olivereta,-0.39832,39.47386,2,14,16
 221,Manuel de Falla - Hernández Lázaro,Sant Pau,Campanar,-0.40285,39.47527,1,19,20
@@ -244,7 +244,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 244,Valle de la Ballestera - Pio Baroja,Sant Pau,Campanar,-0.40614,39.47851,4,16,20
 245,Nueve de Octubre - Cieza,Nou Moles,L'Olivereta,-0.40527,39.47213,0,20,20
 246,Tres Cruces - Hospital General,La Fontsanta,L'Olivereta,-0.40651,39.46909,0,20,20
-247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,2,13,15
+247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,1,14,15
 248,Tres Cruces - Jose Maria Mortes Lerma,Vara de Quart,Patraix,-0.40497,39.46284,0,20,20
 249,Tres Cruces - Segunda República Española,Vara de Quart,Patraix,-0.40274,39.45951,2,13,15
 250,Tres Cruces - Pio XI,Sant Isidre,Patraix,-0.40081,39.45635,0,15,15
