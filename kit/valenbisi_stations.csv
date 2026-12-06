@@ -8,15 +8,15 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,5,14,19
 8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,9,0,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,8,17,25
-10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,1,14,15
-11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,7,20,27
+10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,2,13,15
+11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,8,19,27
 12,Calle Salvá - Calle Poeta Querol (Antigua ubicación MINYANA),La Xerea,Ciutat Vella,-0.37401,39.47197,2,18,20
 13,Alfonso el Magnánimo - Nave,Sant Francesc,Ciutat Vella,-0.37087,39.47206,8,15,24
 14,Huesca - Barón de Cárcer,Sant Francesc,Ciutat Vella,-0.37972,39.46897,1,19,20
 15,Ribera - Plaza Ayuntamiento,Sant Francesc,Ciutat Vella,-0.37564,39.46909,2,32,34
 16,"Colón, 60",El Pla del Remei,L'Eixample,-0.37043,39.47009,2,14,16
 17,Xátiva - Bailén (Estación del Norte),La Roqueta,Extramurs,-0.37726,39.46747,8,22,30
-18,Colón 20-22,El Pla del Remei,L'Eixample,-0.37297,39.46831,1,23,25
+18,Colón 20-22,El Pla del Remei,L'Eixample,-0.37297,39.46831,1,24,25
 19,Juan Llorens - Quart,La Petxina,Extramurs,-0.39159,39.47437,6,9,15
 20,Quart - Fernando el Católico,El Botanic,Extramurs,-0.38785,39.47503,0,16,16
 21,Juan Llorens - Literato Gabriel Miró,La Petxina,Extramurs,-0.39021,39.47237,1,15,16
@@ -34,7 +34,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 33,Germanías - Ruzafa,Russafa,L'Eixample,-0.37399,39.46482,2,18,20
 34,Regne de Valencia - Doctor Sumsi,La Gran Via,L'Eixample,-0.36996,39.46412,0,17,17
 35,Regne de Valencia - Almirante Cadarso,La Gran Via,L'Eixample,-0.36699,39.46375,5,5,20
-36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,15,10,25
+36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,16,9,25
 37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,13,5,20
 38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,9,6,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,17,1,19
@@ -77,10 +77,10 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 76,Campoamor - Músico Ginés,Ciutat Jardi,Algirós,-0.34346,39.47008,19,0,19
 77,Molinell - Calderón de la Barca,Trinitat,La Saïdia,-0.36567,39.48497,14,6,20
 78,Aragón - Vicente Sancho Tello,Mestalla,El Pla del Real,-0.35869,39.46995,20,0,20
-79,Aragón - Ernesto Ferrer,Mestalla,El Pla del Real,-0.35724,39.47278,20,0,20
+79,Aragón - Ernesto Ferrer,Mestalla,El Pla del Real,-0.35724,39.47278,19,1,20
 80,Amadeo de Saboya (frente Ayuntamiento),Mestalla,El Pla del Real,-0.3623,39.47374,19,6,25
 81,Micer Mascó - Rodriguez Fornos,Exposicio,El Pla del Real,-0.36098,39.47513,15,5,20
-82,Guillem de Castro (Torres de Quart),El Carme,Ciutat Vella,-0.38391,39.47606,7,7,15
+82,Guillem de Castro (Torres de Quart),El Carme,Ciutat Vella,-0.38391,39.47606,8,6,15
 83,General Elio - Llano del Real,Exposicio,El Pla del Real,-0.36697,39.47759,20,5,25
 84,"Serrería, 67",L'Illa Perduda,Algirós,-0.33523,39.46712,7,7,15
 85,Blasco Ibañez - Jaime Roig,Ciutat Universitaria,El Pla del Real,-0.36472,39.47946,4,19,23
@@ -136,7 +136,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 135,Constitución - Reus,Marxalenes,La Saïdia,-0.3785,39.4857,8,11,20
 136,Economista Gay - Constitución,Tormos,La Saïdia,-0.37561,39.48994,9,11,20
 137,Economista Gay - Luis Crumiere,Tormos,La Saïdia,-0.3799,39.48903,14,6,20
-138,San Pancracio - Periodista Llorente,Marxalenes,La Saïdia,-0.38422,39.48819,4,16,20
+138,San Pancracio - Periodista Llorente,Marxalenes,La Saïdia,-0.38422,39.48819,5,15,20
 139,Reus - Alquería de la Estrella,Marxalenes,La Saïdia,-0.38287,39.48571,3,12,15
 140,Campanar - Nicasio Benlloch,El Calvari,Campanar,-0.3896,39.488,2,18,20
 141,Gregorio Gea - Padre Ferris,Les Tendetes,Campanar,-0.38516,39.48327,3,17,20
@@ -158,7 +158,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,14,0,15
 159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,10,5,17
 160,José María de Haro - Justo y Pastor,L'Illa Perduda,Algirós,-0.33898,39.46734,15,5,20
-161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,9,6,15
+161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,10,5,15
 162,Armada Española - Mariano Cuber,Cabanyal-Canyamelar,Poblats Marítims,-0.3298,39.4636,9,8,19
 163,Paseo Neptuno 32-34,Cabanyal-Canyamelar,Poblats Marítims,-0.3234,39.46444,17,3,20
 164,Pavía - Columbretes,Cabanyal-Canyamelar,Poblats Marítims,-0.32463,39.46846,7,10,17
@@ -203,7 +203,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 203,Reina Violante - Escultor García Mas,Sant Pau,Campanar,-0.40118,39.48461,4,11,15
 204,Corts Valencianes - General Avilés,Sant Pau,Campanar,-0.39659,39.48584,1,19,20
 205,Nicasio Benlloch - Amics dels Corpus,Benicalap,Benicalap,-0.39309,39.48929,2,22,24
-206,Periodista Gil Sumbiela - Poeta Serrano Clavero,Benicalap,Benicalap,-0.38901,39.49271,3,12,15
+206,Periodista Gil Sumbiela - Poeta Serrano Clavero,Benicalap,Benicalap,-0.38901,39.49271,2,13,15
 207,"Giorgeta, 64",La Raiosa,Jesús,-0.38191,39.45539,1,14,15
 208,Carteros - Mossen Febrer,La Creu Coberta,Jesús,-0.38858,39.45169,1,19,20
 209,Gaspar Aguilar - Músico Penella,L'Hort de Senabre,Jesús,-0.39328,39.4519,17,0,17
@@ -246,7 +246,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 246,Tres Cruces - Hospital General,La Fontsanta,L'Olivereta,-0.40651,39.46909,0,20,20
 247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,0,15,15
 248,Tres Cruces - Jose Maria Mortes Lerma,Vara de Quart,Patraix,-0.40497,39.46284,0,20,20
-249,Tres Cruces - Segunda República Española,Vara de Quart,Patraix,-0.40274,39.45951,2,13,15
+249,Tres Cruces - Segunda República Española,Vara de Quart,Patraix,-0.40274,39.45951,3,12,15
 250,Tres Cruces - Pio XI,Sant Isidre,Patraix,-0.40081,39.45635,0,15,15
 251,Arquitecto Segura del Lago - Camino Nuevo de Picaña,Sant Isidre,Patraix,-0.40441,39.45583,3,12,15
 252,Dels Gremis - Campos Crespo,Sant Isidre,Patraix,-0.40357,39.45029,6,14,20
