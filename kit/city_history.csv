@@ -1,5 +1,4 @@
 captured_at,bikes_available,docks_free,stations_no_bikes,stations_no_free_docks,stations_out_of_service,traffic_reading_sum,traffic_sensors_reporting,segments_flowing,segments_dense,segments_congested,segments_closed
-2026-12-03T11:30:00+01:00,2128,3214,30,13,0,382069,354,409,0,0,4
 2026-12-03T11:40:00+01:00,2146,3196,24,11,0,382069,354,409,0,0,4
 2026-12-03T11:50:00+01:00,2119,3223,25,13,0,382069,354,409,0,0,4
 2026-12-03T12:00:00+01:00,2106,3237,26,16,0,382069,354,408,1,0,4
@@ -430,3 +429,4 @@ captured_at,bikes_available,docks_free,stations_no_bikes,stations_no_free_docks,
 2026-12-06T11:00:00+01:00,2114,3213,43,22,1,382069,354,242,0,0,173
 2026-12-06T11:10:00+01:00,2115,3213,42,19,1,382069,354,242,0,0,173
 2026-12-06T11:20:00+01:00,2141,3186,38,22,1,382069,354,243,0,0,172
+2026-12-06T11:30:00+01:00,2147,3179,38,25,1,382069,354,242,0,0,173
