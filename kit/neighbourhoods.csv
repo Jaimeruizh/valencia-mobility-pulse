@@ -35,8 +35,8 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 103,Malilla,Quatre Carreres,2.508,7,155,66,32,5,9.41,3.3,Low
 063,Jaume Roig,El Pla del Real,0.187,1,20,0,7,9,0.7,2.6,Low
 141,Benimaclet,Benimaclet,0.752,5,89,40,19,8,5.1,3.1,Low
-064,Ciutat Universitaria,El Pla del Real,0.274,5,136,29,10,11,3.38,3,Low
-161,Benicalap,Benicalap,1.721,11,199,33,36,10,12.76,3.4,Low
+064,Ciutat Universitaria,El Pla del Real,0.274,5,136,28,10,11,3.38,3,Low
+161,Benicalap,Benicalap,1.721,11,199,34,36,10,12.76,3.4,Low
 055,Sant Antoni,La Saïdia,0.25,1,20,6,5,5,0.66,2.6,Low
 062,Mestalla,El Pla del Real,0.844,6,125,100,28,15,10.08,3.2,Low
 122,Albors,Camins al Grau,0.256,3,55,55,6,5,1.7,2.8,Low
@@ -47,7 +47,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 113,La Malva-Rosa,Poblats Marítims,0.734,6,105,82,23,7,5.1,2.8,Low
 134,La Vega Baixa,Algirós,0.191,2,39,36,5,6,0.89,2.7,Low
 121,Aiora,Camins al Grau,0.652,7,144,135,8,4,4.3,2.4,Medium
-132,Ciutat Jardi,Algirós,0.364,3,80,76,10,6,2.24,2.5,Medium
+132,Ciutat Jardi,Algirós,0.364,3,80,75,10,6,2.24,2.5,Medium
 115,Natzaret,Poblats Marítims,0.917,2,30,30,12,4,0.74,2.7,Low
 106,La Punta,Quatre Carreres,6.216,1,20,19,44,8,8.14,2.9,Low
 111,El Grau,Poblats Marítims,5.234,3,54,31,15,7,4.66,2.6,Low
@@ -58,7 +58,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 083,Vara de Quart,Patraix,1.035,4,70,30,13,5,4.14,2.9,Low
 081,Patraix,Patraix,0.622,3,45,10,20,9,7.13,2.9,Low
 073,Tres Forques,L'Olivereta,0.527,3,45,8,11,6,3.95,2.5,Medium
-071,Nou Moles,L'Olivereta,0.74,8,146,42,19,9,5.42,2.6,Low
+071,Nou Moles,L'Olivereta,0.74,8,146,41,19,9,5.42,2.6,Low
 072,Soternes,L'Olivereta,0.225,1,15,4,5,5,0,2.2,High
 075,La Llum,L'Olivereta,0.175,1,20,15,6,3,1.92,2.6,Low
 044,Sant Pau,Campanar,3.902,11,203,27,25,6,11.86,3.9,Low
