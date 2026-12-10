@@ -8,7 +8,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,0,19,19
 8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,1,8,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,0,25,25
-10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,4,11,15
+10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,2,13,15
 11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,0,27,27
 12,Calle Salvá - Calle Poeta Querol (Antigua ubicación MINYANA),La Xerea,Ciutat Vella,-0.37401,39.47197,0,20,20
 13,Alfonso el Magnánimo - Nave,Sant Francesc,Ciutat Vella,-0.37087,39.47206,0,23,24
@@ -17,7 +17,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 16,"Colón, 60",El Pla del Remei,L'Eixample,-0.37043,39.47009,0,16,16
 17,Xátiva - Bailén (Estación del Norte),La Roqueta,Extramurs,-0.37726,39.46747,2,28,30
 18,Colón 20-22,El Pla del Remei,L'Eixample,-0.37297,39.46831,0,25,25
-19,Juan Llorens - Quart,La Petxina,Extramurs,-0.39159,39.47437,14,1,15
+19,Juan Llorens - Quart,La Petxina,Extramurs,-0.39159,39.47437,13,2,15
 20,Quart - Fernando el Católico,El Botanic,Extramurs,-0.38785,39.47503,2,14,16
 21,Juan Llorens - Literato Gabriel Miró,La Petxina,Extramurs,-0.39021,39.47237,9,7,16
 22,Angel Guimerá - Juan Llorens,Arrancapins,Extramurs,-0.38835,39.46979,11,4,15
@@ -34,8 +34,8 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 33,Germanías - Ruzafa,Russafa,L'Eixample,-0.37399,39.46482,1,19,20
 34,Regne de Valencia - Doctor Sumsi,La Gran Via,L'Eixample,-0.36996,39.46412,4,13,17
 35,Regne de Valencia - Almirante Cadarso,La Gran Via,L'Eixample,-0.36699,39.46375,2,8,20
-36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,1,24,25
-37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,17,3,20
+36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,3,22,25
+37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,18,2,20
 38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,12,3,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,10,8,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,26,26
@@ -94,7 +94,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 93,Blasco Ibañez - Poeta Durán Tortajada,Ciutat Jardi,Algirós,-0.34381,39.47228,37,0,38
 94,Blasco Ibañez - Clariano,La Vega Baixa,Algirós,-0.35158,39.47538,16,4,20
 95,Naranjos (Magisterio),La Carrasca,Algirós,-0.34612,39.47984,1,31,33
-96,Blasco Ibañez - Yecla,L'Amistat,Algirós,-0.34821,39.47355,15,6,21
+96,Blasco Ibañez - Yecla,L'Amistat,Algirós,-0.34821,39.47355,14,7,21
 97,Blasco Ibañez 121,Ciutat Jardi,Algirós,-0.34313,39.47307,21,2,23
 98,Justo y Pastor - Duque de Gaeta,Albors,Camins al Grau,-0.34844,39.46968,15,0,15
 99,Blasco Ibañez 166 - Pintor José Mongrell,L'Illa Perduda,Algirós,-0.34048,39.47134,20,1,21
@@ -117,7 +117,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 116,Doctor Vicente Zaragozá - Ramón Asensio,Benimaclet,Benimaclet,-0.35756,39.48325,15,0,15
 117,Gascó Oliag - Primado Reig,Ciutat Universitaria,El Pla del Real,-0.35707,39.47925,11,19,30
 118,Gómez Ferrer - Álvaro de Bazán,Ciutat Universitaria,El Pla del Real,-0.36042,39.48047,18,2,20
-119,Jaime Roig - Bachiller,Jaume Roig,El Pla del Real,-0.36323,39.48252,12,7,20
+119,Jaime Roig - Bachiller,Jaume Roig,El Pla del Real,-0.36323,39.48252,11,8,20
 120,Doctor Vicente Zaragozá - Emilio Baró,Benimaclet,Benimaclet,-0.36205,39.48488,15,2,18
 121,Murta - Sant Eperit,Benimaclet,Benimaclet,-0.35877,39.48618,13,2,15
 122,Músico Hipólito Martínez - Diógenes López Mecho,Cami de Vera,Benimaclet,-0.35407,39.48449,14,1,15
@@ -147,7 +147,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 146,Av. Campanar (La Fe),Campanar,Campanar,-0.39116,39.48474,11,19,30
 147,Pie de la Cruz - Rejas,El Mercat,Ciutat Vella,-0.38021,39.4732,1,14,15
 148,C/Xàtiva 30-32,Russafa,L'Eixample,-0.37538,39.46715,0,34,35
-149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,9,11,20
+149,Peris y Valero - Salamanca,La Gran Via,L'Eixample,-0.3618,39.46293,8,12,20
 151,Jerónimo Monsoriu - Alcalde Cano Coloma,Aiora,Camins al Grau,-0.33712,39.46467,18,1,20
 152,Reina Doña María - Cádiz,Russafa,L'Eixample,-0.37271,39.46093,0,14,15
 153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,8,16,24
@@ -180,7 +180,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 180,Doctor Waksman - Nieves,En Corts,Quatre Carreres,-0.37068,39.45602,15,5,20
 181,"Zapadores, 23",Montolivet,Quatre Carreres,-0.36819,39.458,9,6,15
 182,Ausias March - Pianista Amparo Iturbi,Malilla,Quatre Carreres,-0.37497,39.45543,21,0,21
-183,Ausias March - Av. de la Plata,En Corts,Quatre Carreres,-0.37228,39.45262,17,1,18
+183,Ausias March - Av. de la Plata,En Corts,Quatre Carreres,-0.37228,39.45262,16,2,18
 184,Bombero Ramón Duart - Hermanos Maristas,Na Rovella,Quatre Carreres,-0.36557,39.45278,6,9,15
 185,Ebanista Caselles - Ausias March,Na Rovella,Quatre Carreres,-0.3705,39.45004,15,0,15
 186,Benifairó de Valldigna - Joaquín Benlloch,Malilla,Quatre Carreres,-0.37402,39.45039,12,2,14
@@ -199,7 +199,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 199,Beato Nicolás Factor - Convento de Jesús,Patraix,Patraix,-0.39156,39.46159,6,9,15
 200,Av. del Cid - Julián Peña,Nou Moles,L'Olivereta,-0.39321,39.46774,6,9,15
 201,Perez Galdós - Nou Moles,Nou Moles,L'Olivereta,-0.39367,39.47171,14,6,20
-202,Pechina - Teruel,La Petxina,Extramurs,-0.39333,39.47622,11,9,20
+202,Pechina - Teruel,La Petxina,Extramurs,-0.39333,39.47622,10,10,20
 203,Reina Violante - Escultor García Mas,Sant Pau,Campanar,-0.40118,39.48461,1,14,15
 204,Corts Valencianes - General Avilés,Sant Pau,Campanar,-0.39659,39.48584,7,13,20
 205,Nicasio Benlloch - Amics dels Corpus,Benicalap,Benicalap,-0.39309,39.48929,4,20,24
