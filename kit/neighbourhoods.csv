@@ -1,5 +1,5 @@
 code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_available_now,bus_stops,bus_lines,cycle_route_km,vulnerability_index_2021,vulnerability_level_2021
-093,La Creu Coberta,Jesús,0.375,1,20,12,7,3,1.38,2.6,Low
+093,La Creu Coberta,Jesús,0.375,1,20,13,7,3,1.38,2.6,Low
 104,La Fonteta S.Lluis,Quatre Carreres,0.239,2,30,13,8,3,0.02,2.5,Medium
 175,Rafalell-Vistabella,Pobles del Nord,2.129,0,0,0,0,0,0,,
 142,Cami de Vera,Benimaclet,0.828,2,30,29,1,1,2.48,2.9,Low
@@ -14,7 +14,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 171,Benifaraig,Pobles del Nord,1.424,0,0,0,8,1,0,,
 152,Torrefiel,Rascanya,0.701,6,95,57,27,7,3.71,3,Low
 054,Tormos,La Saïdia,0.28,2,40,17,6,6,1.73,2.6,Low
-051,Marxalenes,La Saïdia,0.391,4,79,58,13,12,3.73,2.4,Medium
+051,Marxalenes,La Saïdia,0.391,4,79,57,13,12,3.73,2.4,Medium
 043,El Calvari,Campanar,0.094,1,20,12,4,5,1.77,1.9,High
 052,Morvedre,La Saïdia,0.429,2,30,29,13,9,3.41,2.3,High
 053,Trinitat,La Saïdia,0.596,4,75,40,10,13,4.7,2.8,Low
@@ -40,7 +40,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 055,Sant Antoni,La Saïdia,0.25,1,20,15,5,5,0.66,2.6,Low
 062,Mestalla,El Pla del Real,0.844,6,125,37,28,15,10.08,3.2,Low
 122,Albors,Camins al Grau,0.256,3,55,55,6,5,1.7,2.8,Low
-133,L'Amistat,Algirós,0.209,2,46,37,8,8,1.17,2.4,Medium
+133,L'Amistat,Algirós,0.209,2,46,38,8,8,1.17,2.4,Medium
 114,Betero,Poblats Marítims,0.267,1,15,15,6,4,4.59,2.4,Medium
 112,Cabanyal-Canyamelar,Poblats Marítims,1.351,11,198,156,37,8,6.54,2.9,Low
 135,La Carrasca,Algirós,1.948,13,351,56,17,6,10.52,3.7,Low
@@ -58,7 +58,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 083,Vara de Quart,Patraix,1.035,4,70,29,13,5,4.14,2.9,Low
 081,Patraix,Patraix,0.622,3,45,13,20,9,7.13,2.9,Low
 073,Tres Forques,L'Olivereta,0.527,3,45,6,11,6,3.95,2.5,Medium
-071,Nou Moles,L'Olivereta,0.74,8,146,51,19,9,5.42,2.6,Low
+071,Nou Moles,L'Olivereta,0.74,8,146,52,19,9,5.42,2.6,Low
 072,Soternes,L'Olivereta,0.225,1,15,0,5,5,0,2.2,High
 075,La Llum,L'Olivereta,0.175,1,20,6,6,3,1.92,2.6,Low
 044,Sant Pau,Campanar,3.902,11,203,46,25,6,11.86,3.9,Low
