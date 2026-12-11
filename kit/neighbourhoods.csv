@@ -1,6 +1,6 @@
 code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_available_now,bus_stops,bus_lines,cycle_route_km,vulnerability_index_2021,vulnerability_level_2021
 093,La Creu Coberta,Jesús,0.375,1,20,14,7,3,1.38,2.6,Low
-104,La Fonteta S.Lluis,Quatre Carreres,0.239,2,30,3,8,3,0.02,2.5,Medium
+104,La Fonteta S.Lluis,Quatre Carreres,0.239,2,30,2,8,3,0.02,2.5,Medium
 175,Rafalell-Vistabella,Pobles del Nord,2.129,0,0,0,0,0,0,,
 142,Cami de Vera,Benimaclet,0.828,2,30,25,1,1,2.48,2.9,Low
 181,Benimamet,Pobles de l'Oest,1.479,2,25,7,21,1,1.59,,
@@ -12,7 +12,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 173,Carpesa,Pobles del Nord,2.259,0,0,0,6,1,0,,
 177,Borboto,Pobles del Nord,1.422,0,0,0,3,1,0,,
 171,Benifaraig,Pobles del Nord,1.424,0,0,0,8,1,0,,
-152,Torrefiel,Rascanya,0.701,6,95,58,27,7,3.71,3,Low
+152,Torrefiel,Rascanya,0.701,6,95,57,27,7,3.71,3,Low
 054,Tormos,La Saïdia,0.28,2,40,28,6,6,1.73,2.6,Low
 051,Marxalenes,La Saïdia,0.391,4,79,51,13,12,3.73,2.4,Medium
 043,El Calvari,Campanar,0.094,1,20,18,4,5,1.77,1.9,High
@@ -22,15 +22,15 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 031,El Botanic,Extramurs,0.37,2,31,5,7,10,3.62,3,Low
 061,Exposicio,El Pla del Real,0.382,4,125,6,11,14,4.7,2.9,Low
 012,La Xerea,Ciutat Vella,0.312,3,60,3,6,17,2.64,3,Low
-015,El Mercat,Ciutat Vella,0.173,2,34,2,4,6,0,2.8,Low
+015,El Mercat,Ciutat Vella,0.173,2,34,1,4,6,0,2.8,Low
 014,El Pilar,Ciutat Vella,0.162,0,0,0,5,8,0.27,2.8,Low
 022,El Pla del Remei,L'Eixample,0.387,6,130,0,15,19,2.06,2.9,Low
 131,L'Illa Perduda,Algirós,0.232,3,56,52,6,4,0.41,2.6,Low
-034,Arrancapins,Extramurs,0.875,9,190,57,21,17,8.56,3.2,Low
+034,Arrancapins,Extramurs,0.875,9,190,56,21,17,8.56,3.2,Low
 032,La Roqueta,Extramurs,0.231,2,50,4,8,15,2.12,2.7,Low
 091,La Raiosa,Jesús,0.376,4,66,38,15,8,3.6,2.5,Medium
 084,Safranar,Patraix,0.442,3,50,33,10,3,0.6,2.9,Low
-153,Sant Llorens,Rascanya,1.534,4,75,53,9,2,3.49,3.7,Low
+153,Sant Llorens,Rascanya,1.534,4,75,55,9,2,3.49,3.7,Low
 102,En Corts,Quatre Carreres,0.364,2,38,27,15,5,2.33,2.2,High
 103,Malilla,Quatre Carreres,2.508,7,155,67,32,5,9.41,3.3,Low
 063,Jaume Roig,El Pla del Real,0.187,1,20,13,7,9,0.7,2.6,Low
@@ -51,14 +51,14 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 115,Natzaret,Poblats Marítims,0.917,2,30,16,12,4,0.74,2.7,Low
 106,La Punta,Quatre Carreres,6.216,1,20,12,44,8,8.14,2.9,Low
 111,El Grau,Poblats Marítims,5.234,3,54,30,15,7,4.66,2.6,Low
-021,Russafa,L'Eixample,0.877,7,139,62,28,12,13.88,3.3,Low
-023,La Gran Via,L'Eixample,0.467,6,116,8,17,11,3.38,2.9,Low
-101,Montolivet,Quatre Carreres,0.475,5,98,60,23,11,2.69,2.3,High
+021,Russafa,L'Eixample,0.877,7,139,63,28,12,13.88,3.3,Low
+023,La Gran Via,L'Eixample,0.467,6,116,9,17,11,3.38,2.9,Low
+101,Montolivet,Quatre Carreres,0.475,5,98,59,23,11,2.69,2.3,High
 074,La Fontsanta,L'Olivereta,0.323,3,58,9,14,7,2.55,2.5,Medium
 083,Vara de Quart,Patraix,1.035,4,70,36,13,5,4.14,2.9,Low
 081,Patraix,Patraix,0.622,3,45,34,20,9,7.13,2.9,Low
 073,Tres Forques,L'Olivereta,0.527,3,45,8,11,6,3.95,2.5,Medium
-071,Nou Moles,L'Olivereta,0.74,8,146,57,19,9,5.42,2.6,Low
+071,Nou Moles,L'Olivereta,0.74,8,146,56,19,9,5.42,2.6,Low
 072,Soternes,L'Olivereta,0.225,1,15,1,5,5,0,2.2,High
 075,La Llum,L'Olivereta,0.175,1,20,7,6,3,1.92,2.6,Low
 044,Sant Pau,Campanar,3.902,11,203,47,25,6,11.86,3.9,Low
@@ -86,4 +86,4 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 016,Sant Francesc,Ciutat Vella,0.439,6,146,2,27,26,0.69,3,Low
 094,Sant Marcel.Li,Jesús,0.331,3,57,41,8,7,4.42,2.4,Medium
 151,Els Orriols,Rascanya,0.397,3,60,54,19,4,3.01,2.3,High
-011,La Seu,Ciutat Vella,0.221,2,34,1,3,9,0.85,2.9,Low
+011,La Seu,Ciutat Vella,0.221,2,34,2,3,9,0.85,2.9,Low
