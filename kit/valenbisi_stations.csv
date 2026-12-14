@@ -9,7 +9,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,0,9,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,0,24,25
 10,Hospital - Horno del Hospital,Sant Francesc,Ciutat Vella,-0.38261,39.47082,0,15,15
-11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,1,26,27
+11,Plaza Ayuntamiento - Cotanda,Sant Francesc,Ciutat Vella,-0.37678,39.47119,0,27,27
 12,Calle Salvá - Calle Poeta Querol (Antigua ubicación MINYANA),La Xerea,Ciutat Vella,-0.37401,39.47197,0,20,20
 13,Alfonso el Magnánimo - Nave,Sant Francesc,Ciutat Vella,-0.37087,39.47206,0,23,24
 14,Huesca - Barón de Cárcer,Sant Francesc,Ciutat Vella,-0.37972,39.46897,0,19,20
@@ -39,9 +39,9 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,6,9,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,9,9,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,26,26
-41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,8,12,20
+41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,9,11,20
 42,Av. de la Plata (Museo Fallero),Montolivet,Quatre Carreres,-0.35866,39.45878,5,14,20
-43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,16,4,20
+43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,17,3,20
 44,Antigua: General Urrutia - Av. de la Plata,Na Rovella,Quatre Carreres,-0.36301,39.45643,12,6,19
 45,Hermanos Maristas - Amado Granel (Ant. General Urrutia),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.36186,39.45382,15,0,15
 46,Pintor Luis Arcas - Inst. Obrero Valenciano,Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35879,39.45551,14,5,20
@@ -65,8 +65,8 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 64,Av. Puerto 61-63,Albors,Camins al Grau,-0.3542,39.46652,15,5,20
 65,Av. Puerto - Doctor Manuel Candela,Aiora,Camins al Grau,-0.35084,39.46552,18,0,19
 66,Guillem de Anglesola - Av. Puerto,Aiora,Camins al Grau,-0.34626,39.46427,25,0,25
-67,Juan Verdeguer - Toneleros,El Grau,Poblats Marítims,-0.3368,39.45886,13,1,14
-68,Av. Puerto - José Aguilar,Aiora,Camins al Grau,-0.34173,39.4628,18,1,20
+67,Juan Verdeguer - Toneleros,El Grau,Poblats Marítims,-0.3368,39.45886,14,0,14
+68,Av. Puerto - José Aguilar,Aiora,Camins al Grau,-0.34173,39.4628,19,0,20
 69,Av. Puerto - Serrería,Aiora,Camins al Grau,-0.33872,39.46195,24,0,25
 70,"Colón, 44",El Pla del Remei,L'Eixample,-0.37124,39.46959,0,20,20
 71,Av. Puerto - Plaza Tribunal de les Aigües,El Grau,Poblats Marítims,-0.33353,39.46038,20,0,20
@@ -123,7 +123,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 122,Músico Hipólito Martínez - Diógenes López Mecho,Cami de Vera,Benimaclet,-0.35407,39.48449,13,1,15
 123,Albocácer - Vinaroz,Sant Llorens,Rascanya,-0.36484,39.48767,8,12,20
 124,Azagador de Alboraya - Dolores Marqués,Benimaclet,Benimaclet,-0.36196,39.4885,22,3,25
-125,"Masquefa, 42 - 44",Cami de Vera,Benimaclet,-0.35862,39.48969,13,2,15
+125,"Masquefa, 42 - 44",Cami de Vera,Benimaclet,-0.35862,39.48969,14,1,15
 126,Alfahuir - José Chabas Bordehore,Sant Llorens,Rascanya,-0.3601,39.4931,10,10,20
 127,Alfahuir - Duque de Mandas,Sant Llorens,Rascanya,-0.36445,39.49059,15,5,20
 128,Alfahuir - Peñiscola,Els Orriols,Rascanya,-0.36754,39.48877,11,13,25

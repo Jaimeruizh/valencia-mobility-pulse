@@ -2,7 +2,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 093,La Creu Coberta,Jesús,0.375,1,20,6,7,3,1.38,2.6,Low
 104,La Fonteta S.Lluis,Quatre Carreres,0.239,2,30,17,8,3,0.02,2.5,Medium
 175,Rafalell-Vistabella,Pobles del Nord,2.129,0,0,0,0,0,0,,
-142,Cami de Vera,Benimaclet,0.828,2,30,26,1,1,2.48,2.9,Low
+142,Cami de Vera,Benimaclet,0.828,2,30,27,1,1,2.48,2.9,Low
 181,Benimamet,Pobles de l'Oest,1.479,2,25,1,21,1,1.59,,
 182,Beniferri,Pobles de l'Oest,0.535,2,35,5,3,2,1.7,,
 195,El Palmar,Pobles del Sud,36.922,0,0,0,8,2,0,,
@@ -46,14 +46,14 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 135,La Carrasca,Algirós,1.948,13,351,173,17,6,10.52,3.7,Low
 113,La Malva-Rosa,Poblats Marítims,0.734,6,105,57,23,7,5.1,2.8,Low
 134,La Vega Baixa,Algirós,0.191,2,39,37,5,6,0.89,2.7,Low
-121,Aiora,Camins al Grau,0.652,7,144,139,8,4,4.3,2.4,Medium
+121,Aiora,Camins al Grau,0.652,7,144,140,8,4,4.3,2.4,Medium
 132,Ciutat Jardi,Algirós,0.364,3,80,74,10,6,2.24,2.5,Medium
 115,Natzaret,Poblats Marítims,0.917,2,30,21,12,4,0.74,2.7,Low
 106,La Punta,Quatre Carreres,6.216,1,20,19,44,8,8.14,2.9,Low
-111,El Grau,Poblats Marítims,5.234,3,54,40,15,7,4.66,2.6,Low
+111,El Grau,Poblats Marítims,5.234,3,54,41,15,7,4.66,2.6,Low
 021,Russafa,L'Eixample,0.877,7,139,34,28,12,13.88,3.3,Low
 023,La Gran Via,L'Eixample,0.467,6,116,49,17,11,3.38,2.9,Low
-101,Montolivet,Quatre Carreres,0.475,5,98,53,23,11,2.69,2.3,High
+101,Montolivet,Quatre Carreres,0.475,5,98,55,23,11,2.69,2.3,High
 074,La Fontsanta,L'Olivereta,0.323,3,58,30,14,7,2.55,2.5,Medium
 083,Vara de Quart,Patraix,1.035,4,70,28,13,5,4.14,2.9,Low
 081,Patraix,Patraix,0.622,3,45,30,20,9,7.13,2.9,Low
@@ -83,7 +83,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 192,Castellar-L'Oliveral,Pobles del Sud,2.99,0,0,0,28,2,0.71,,
 191,El Forn D'Alcedo,Pobles del Sud,1.201,0,0,0,3,2,0,,
 197,La Torre,Pobles del Sud,0.42,0,0,0,8,3,0.97,,
-016,Sant Francesc,Ciutat Vella,0.439,6,146,1,27,26,0.69,3,Low
+016,Sant Francesc,Ciutat Vella,0.439,6,146,0,27,26,0.69,3,Low
 094,Sant Marcel.Li,Jesús,0.331,3,57,35,8,7,4.42,2.4,Medium
 151,Els Orriols,Rascanya,0.397,3,60,37,19,4,3.01,2.3,High
 011,La Seu,Ciutat Vella,0.221,2,34,0,3,9,0.85,2.9,Low
