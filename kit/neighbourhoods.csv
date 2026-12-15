@@ -12,7 +12,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 173,Carpesa,Pobles del Nord,2.259,0,0,0,6,1,0,,
 177,Borboto,Pobles del Nord,1.422,0,0,0,3,1,0,,
 171,Benifaraig,Pobles del Nord,1.424,0,0,0,8,1,0,,
-152,Torrefiel,Rascanya,0.701,6,95,67,27,7,3.71,3,Low
+152,Torrefiel,Rascanya,0.701,6,95,68,27,7,3.71,3,Low
 054,Tormos,La Saïdia,0.28,2,40,11,6,6,1.73,2.6,Low
 051,Marxalenes,La Saïdia,0.391,4,79,34,13,12,3.73,2.4,Medium
 043,El Calvari,Campanar,0.094,1,20,8,4,5,1.77,1.9,High
@@ -43,8 +43,8 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 133,L'Amistat,Algirós,0.209,2,46,43,8,8,1.17,2.4,Medium
 114,Betero,Poblats Marítims,0.267,1,15,13,6,4,4.59,2.4,Medium
 112,Cabanyal-Canyamelar,Poblats Marítims,1.351,11,198,144,37,8,6.54,2.9,Low
-135,La Carrasca,Algirós,1.948,13,351,48,17,6,10.52,3.7,Low
-113,La Malva-Rosa,Poblats Marítims,0.734,6,105,81,23,7,5.1,2.8,Low
+135,La Carrasca,Algirós,1.948,13,351,47,17,6,10.52,3.7,Low
+113,La Malva-Rosa,Poblats Marítims,0.734,6,105,83,23,7,5.1,2.8,Low
 134,La Vega Baixa,Algirós,0.191,2,39,32,5,6,0.89,2.7,Low
 121,Aiora,Camins al Grau,0.652,7,144,139,8,4,4.3,2.4,Medium
 132,Ciutat Jardi,Algirós,0.364,3,80,73,10,6,2.24,2.5,Medium
@@ -83,7 +83,7 @@ code,neighbourhood,district,area_km2,valenbisi_stations,valenbisi_docks,bikes_av
 192,Castellar-L'Oliveral,Pobles del Sud,2.99,0,0,0,28,2,0.71,,
 191,El Forn D'Alcedo,Pobles del Sud,1.201,0,0,0,3,2,0,,
 197,La Torre,Pobles del Sud,0.42,0,0,0,8,3,0.97,,
-016,Sant Francesc,Ciutat Vella,0.439,6,146,7,27,26,0.69,3,Low
+016,Sant Francesc,Ciutat Vella,0.439,6,146,9,27,26,0.69,3,Low
 094,Sant Marcel.Li,Jesús,0.331,3,57,28,8,7,4.42,2.4,Medium
 151,Els Orriols,Rascanya,0.397,3,60,43,19,4,3.01,2.3,High
 011,La Seu,Ciutat Vella,0.221,2,34,0,3,9,0.85,2.9,Low
