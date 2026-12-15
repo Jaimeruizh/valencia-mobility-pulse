@@ -41,7 +41,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,1,25,26
 41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,10,10,20
 42,Av. de la Plata (Museo Fallero),Montolivet,Quatre Carreres,-0.35866,39.45878,8,12,20
-43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,18,2,20
+43,Escultor José Capuz - Oriente,Montolivet,Quatre Carreres,-0.36115,39.45948,19,1,20
 44,Antigua: General Urrutia - Av. de la Plata,Na Rovella,Quatre Carreres,-0.36301,39.45643,5,13,19
 45,Hermanos Maristas - Amado Granel (Ant. General Urrutia),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.36186,39.45382,10,5,15
 46,Pintor Luis Arcas - Inst. Obrero Valenciano,Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35879,39.45551,18,1,20
@@ -84,7 +84,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 83,General Elio - Llano del Real,Exposicio,El Pla del Real,-0.36697,39.47759,2,23,25
 84,"Serrería, 67",L'Illa Perduda,Algirós,-0.33523,39.46712,14,1,15
 85,Blasco Ibañez - Jaime Roig,Ciutat Universitaria,El Pla del Real,-0.36472,39.47946,2,21,23
-86,Gaspar Aguilar - Vicente Parra,Favara,Patraix,-0.39119,39.45524,9,11,20
+86,Gaspar Aguilar - Vicente Parra,Favara,Patraix,-0.39119,39.45524,8,12,20
 87,Blasco Ibañez - Doctor Gómez Ferrer (Clínico),Ciutat Universitaria,El Pla del Real,-0.36188,39.47852,1,27,33
 88,"Blasco Ibañez, 28 (F. Geografía e Historia)",Exposicio,El Pla del Real,-0.36114,39.47751,0,40,40
 89,"Blasco Ibañez, 23 (F. Filosofía y Psicología)",Ciutat Universitaria,El Pla del Real,-0.35932,39.4778,2,28,30
@@ -154,7 +154,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 154,Pescadores - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32955,39.46988,15,0,15
 155,Salamanca - Reina Doña Germana,La Gran Via,L'Eixample,-0.36308,39.46495,16,2,20
 156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,5,7,15
-157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,4,16,20
+157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,5,15,20
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,14,0,15
 159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,11,4,17
 160,José María de Haro - Justo y Pastor,L'Illa Perduda,Algirós,-0.33898,39.46734,20,0,20
@@ -178,7 +178,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,19,1,20
 179,Av. de la Plata - Zapadores,Montolivet,Quatre Carreres,-0.36643,39.45547,10,12,23
 180,Doctor Waksman - Nieves,En Corts,Quatre Carreres,-0.37068,39.45602,17,3,20
-181,"Zapadores, 23",Montolivet,Quatre Carreres,-0.36819,39.458,8,7,15
+181,"Zapadores, 23",Montolivet,Quatre Carreres,-0.36819,39.458,10,5,15
 182,Ausias March - Pianista Amparo Iturbi,Malilla,Quatre Carreres,-0.37497,39.45543,21,0,21
 183,Ausias March - Av. de la Plata,En Corts,Quatre Carreres,-0.37228,39.45262,15,3,18
 184,Bombero Ramón Duart - Hermanos Maristas,Na Rovella,Quatre Carreres,-0.36557,39.45278,4,11,15
@@ -202,7 +202,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 202,Pechina - Teruel,La Petxina,Extramurs,-0.39333,39.47622,6,14,20
 203,Reina Violante - Escultor García Mas,Sant Pau,Campanar,-0.40118,39.48461,13,2,15
 204,Corts Valencianes - General Avilés,Sant Pau,Campanar,-0.39659,39.48584,8,12,20
-205,Nicasio Benlloch - Amics dels Corpus,Benicalap,Benicalap,-0.39309,39.48929,4,20,24
+205,Nicasio Benlloch - Amics dels Corpus,Benicalap,Benicalap,-0.39309,39.48929,3,21,24
 206,Periodista Gil Sumbiela - Poeta Serrano Clavero,Benicalap,Benicalap,-0.38901,39.49271,5,10,15
 207,"Giorgeta, 64",La Raiosa,Jesús,-0.38191,39.45539,11,4,15
 208,Carteros - Mossen Febrer,La Creu Coberta,Jesús,-0.38858,39.45169,12,7,20
