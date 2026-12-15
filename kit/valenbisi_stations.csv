@@ -4,7 +4,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 3,Plaza del Musico López Chavarri,El Carme,Ciutat Vella,-0.38029,39.47684,0,20,20
 4,Plaza de la Virgen - Bailía,La Seu,Ciutat Vella,-0.37534,39.47675,0,23,25
 5,Plaza Poeta Llorente,La Xerea,Ciutat Vella,-0.37114,39.4769,2,13,15
-6,Guillem de Castro - San Pedro Pascual,El Botanic,Extramurs,-0.38408,39.4728,2,13,15
+6,Guillem de Castro - San Pedro Pascual,El Botanic,Extramurs,-0.38408,39.4728,1,14,15
 7,Plaza del Mercado - Taula de Canvis,El Mercat,Ciutat Vella,-0.37919,39.47487,0,19,19
 8,Plaza de la Reina - Mar,La Seu,Ciutat Vella,-0.3753,39.47388,0,9,9
 9,Plaza de Tetuán,La Xerea,Ciutat Vella,-0.36993,39.47436,4,21,25
@@ -14,7 +14,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 13,Alfonso el Magnánimo - Nave,Sant Francesc,Ciutat Vella,-0.37087,39.47206,1,22,24
 14,Huesca - Barón de Cárcer,Sant Francesc,Ciutat Vella,-0.37972,39.46897,0,0,20
 15,Ribera - Plaza Ayuntamiento,Sant Francesc,Ciutat Vella,-0.37564,39.46909,0,34,34
-16,"Colón, 60",El Pla del Remei,L'Eixample,-0.37043,39.47009,0,16,16
+16,"Colón, 60",El Pla del Remei,L'Eixample,-0.37043,39.47009,1,15,16
 17,Xátiva - Bailén (Estación del Norte),La Roqueta,Extramurs,-0.37726,39.46747,0,29,30
 18,Colón 20-22,El Pla del Remei,L'Eixample,-0.37297,39.46831,0,25,25
 19,Juan Llorens - Quart,La Petxina,Extramurs,-0.39159,39.47437,11,4,15
@@ -53,7 +53,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,1,24,25
 53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,16,9,25
 54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,16,4,20
-55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,17,8,25
+55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,18,7,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,2,13,15
 57,Alameda - Pintor Monleón,Mestalla,El Pla del Real,-0.35826,39.46448,5,15,20
 58,Plaza España,La Roqueta,Extramurs,-0.38159,39.46622,3,17,20
@@ -95,7 +95,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 94,Blasco Ibañez - Clariano,La Vega Baixa,Algirós,-0.35158,39.47538,17,3,20
 95,Naranjos (Magisterio),La Carrasca,Algirós,-0.34612,39.47984,0,31,33
 96,Blasco Ibañez - Yecla,L'Amistat,Algirós,-0.34821,39.47355,19,2,21
-97,Blasco Ibañez 121,Ciutat Jardi,Algirós,-0.34313,39.47307,17,4,23
+97,Blasco Ibañez 121,Ciutat Jardi,Algirós,-0.34313,39.47307,18,3,23
 98,Justo y Pastor - Duque de Gaeta,Albors,Camins al Grau,-0.34844,39.46968,14,0,15
 99,Blasco Ibañez 166 - Pintor José Mongrell,L'Illa Perduda,Algirós,-0.34048,39.47134,20,1,21
 100,Blasco Ibañez - Mestre Ripoll,La Carrasca,Algirós,-0.33815,39.47163,20,0,20
@@ -107,7 +107,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 106,Albalat dels Tarongers - Professor Ernest Lluch,La Carrasca,Algirós,-0.34139,39.47674,0,25,25
 107,Campillo de Altobuey (Polideportivo),Betero,Poblats Marítims,-0.33641,39.47486,13,2,15
 108,Luís Peixó 20,Cabanyal-Canyamelar,Poblats Marítims,-0.33392,39.47383,15,0,15
-109,Naranjos - Ingeniero Fausto Elio,La Carrasca,Algirós,-0.33351,39.47682,5,12,20
+109,Naranjos - Ingeniero Fausto Elio,La Carrasca,Algirós,-0.33351,39.47682,6,11,20
 110,UPV Trinquet,La Carrasca,Algirós,-0.33668,39.48074,0,30,30
 111,UPV Galileo,La Carrasca,Algirós,-0.33951,39.48066,0,30,30
 112,Manuel Broseta i Pont - Naranjos,La Carrasca,Algirós,-0.34228,39.47858,0,40,40
@@ -138,7 +138,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 137,Economista Gay - Luis Crumiere,Tormos,La Saïdia,-0.3799,39.48903,4,16,20
 138,San Pancracio - Periodista Llorente,Marxalenes,La Saïdia,-0.38422,39.48819,1,19,20
 139,Reus - Alquería de la Estrella,Marxalenes,La Saïdia,-0.38287,39.48571,9,6,15
-140,Campanar - Nicasio Benlloch,El Calvari,Campanar,-0.3896,39.488,9,11,20
+140,Campanar - Nicasio Benlloch,El Calvari,Campanar,-0.3896,39.488,8,12,20
 141,Gregorio Gea - Padre Ferris,Les Tendetes,Campanar,-0.38516,39.48327,10,9,20
 142,Gregorio Gea - Profesor Beltrán Báguena,Campanar,Campanar,-0.38966,39.48192,0,25,25
 143,Pio XII - Menéndez PIdal (Nuevo Centro),Campanar,Campanar,-0.39094,39.47954,2,28,30
@@ -153,7 +153,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,3,21,24
 154,Pescadores - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32955,39.46988,15,0,15
 155,Salamanca - Reina Doña Germana,La Gran Via,L'Eixample,-0.36308,39.46495,16,2,20
-156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,6,6,15
+156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,7,5,15
 157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,5,15,20
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,14,0,15
 159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,11,4,17
@@ -171,7 +171,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 171,Gran Canaria - Ingeniero Manuel Maese,La Malva-Rosa,Poblats Marítims,-0.32901,39.48306,15,0,15
 172,Pío XII - Campanar,Campanar,Campanar,-0.39335,39.48146,3,17,20
 173,Pío XII - Monestir de Poblet,Campanar,Campanar,-0.39468,39.48454,6,14,20
-174,Monduber - Peset Aleixandre,Benicalap,Benicalap,-0.38665,39.48944,9,10,19
+174,Monduber - Peset Aleixandre,Benicalap,Benicalap,-0.38665,39.48944,10,9,19
 175,Juan XXIII - Domingo Gómez,Torrefiel,Rascanya,-0.38271,39.49259,4,9,15
 176,Cno. Moncada - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37885,39.49202,17,3,20
 177,Alcudia de Crespins - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37349,39.49355,12,1,15
@@ -194,7 +194,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 194,Estación AVE Joaquín Sorolla,Arrancapins,Extramurs,-0.3818,39.46077,0,39,40
 195,Giorgeta - Roig de Corella,La Raiosa,Jesús,-0.38428,39.45938,2,14,16
 196,Jerónimo Muñoz - Gaspar Aguilar,La Raiosa,Jesús,-0.38807,39.45958,4,8,15
-197,Fontanars dels Aforins - Jacinto Labaila,Safranar,Patraix,-0.39233,39.45818,4,11,15
+197,Fontanars dels Aforins - Jacinto Labaila,Safranar,Patraix,-0.39233,39.45818,5,10,15
 198,Fontanars dels Aforins - Vall d'Uixó,Safranar,Patraix,-0.39532,39.46088,7,12,20
 199,Beato Nicolás Factor - Convento de Jesús,Patraix,Patraix,-0.39156,39.46159,9,4,15
 200,Av. del Cid - Julián Peña,Nou Moles,L'Olivereta,-0.39321,39.46774,9,6,15
@@ -231,7 +231,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 231,Alcañiz - Cambrils,Torrefiel,Rascanya,-0.37862,39.49507,15,0,15
 232,San Vicente Paul - Santiago Rusiñol,Sant Llorens,Rascanya,-0.36575,39.49464,5,10,15
 233,San Juan Bosco - Santiago Rusiñol,Els Orriols,Rascanya,-0.36944,39.49716,13,2,15
-234,Plaza Músico Espí,Torrefiel,Rascanya,-0.37364,39.4965,10,4,15
+234,Plaza Músico Espí,Torrefiel,Rascanya,-0.37364,39.4965,9,5,15
 235,Conde Torrefiel - Cecilio Plá,Torrefiel,Rascanya,-0.3772,39.49805,10,5,15
 236,Rio Segre - Rafael Company,Benicalap,Benicalap,-0.38228,39.49507,13,2,15
 237,Levante U.D. - Ecuador,Benicalap,Benicalap,-0.39104,39.49476,6,9,15
@@ -247,7 +247,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,1,14,15
 248,Tres Cruces - Jose Maria Mortes Lerma,Vara de Quart,Patraix,-0.40497,39.46284,1,18,20
 249,Tres Cruces - Segunda República Española,Vara de Quart,Patraix,-0.40274,39.45951,4,10,15
-250,Tres Cruces - Pio XI,Sant Isidre,Patraix,-0.40081,39.45635,1,13,15
+250,Tres Cruces - Pio XI,Sant Isidre,Patraix,-0.40081,39.45635,0,14,15
 251,Arquitecto Segura del Lago - Camino Nuevo de Picaña,Sant Isidre,Patraix,-0.40441,39.45583,3,12,15
 252,Dels Gremis - Campos Crespo,Sant Isidre,Patraix,-0.40357,39.45029,9,11,20
 253,José Meliá Castelló - Campos Crespo,Sant Isidre,Patraix,-0.4011,39.45273,1,14,15
