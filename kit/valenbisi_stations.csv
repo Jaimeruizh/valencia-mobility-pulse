@@ -18,7 +18,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 17,Xátiva - Bailén (Estación del Norte),La Roqueta,Extramurs,-0.37726,39.46747,0,30,30
 18,Colón 20-22,El Pla del Remei,L'Eixample,-0.37297,39.46831,0,25,25
 19,Juan Llorens - Quart,La Petxina,Extramurs,-0.39159,39.47437,1,13,15
-20,Quart - Fernando el Católico,El Botanic,Extramurs,-0.38785,39.47503,6,10,16
+20,Quart - Fernando el Católico,El Botanic,Extramurs,-0.38785,39.47503,5,11,16
 21,Juan Llorens - Literato Gabriel Miró,La Petxina,Extramurs,-0.39021,39.47237,2,14,16
 22,Angel Guimerá - Juan Llorens,Arrancapins,Extramurs,-0.38835,39.46979,3,12,15
 23,Fernando el Católico - Erudito Orellana,Arrancapins,Extramurs,-0.38618,39.47163,3,16,19
@@ -29,14 +29,14 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 28,Navarro Reverter - Grabador Esteve,El Pla del Remei,L'Eixample,-0.36775,39.47158,0,29,29
 29,Plaza América - Cirilo Amorós - Sorní,El Pla del Remei,L'Eixample,-0.3653,39.47011,1,19,20
 30,Cirilo Amorós - Jorge Juan (Mercado Colón),El Pla del Remei,L'Eixample,-0.3685,39.4686,0,20,20
-31,Salamanca - Conde Altea,La Gran Via,L'Eixample,-0.36503,39.46737,11,4,19
+31,Salamanca - Conde Altea,La Gran Via,L'Eixample,-0.36503,39.46737,10,5,19
 32,Conde Altea - Almirante Cadarso,La Gran Via,L'Eixample,-0.36825,39.46601,0,17,20
 33,Germanías - Ruzafa,Russafa,L'Eixample,-0.37399,39.46482,0,20,20
 34,Regne de Valencia - Doctor Sumsi,La Gran Via,L'Eixample,-0.36996,39.46412,0,17,17
 35,Regne de Valencia - Almirante Cadarso,La Gran Via,L'Eixample,-0.36699,39.46375,0,10,20
-36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,6,19,25
+36,Plaza de los Fueros - Conde Trenor,El Carme,Ciutat Vella,-0.37544,39.47907,5,20,25
 37,Peris y Valero - Luis Santángel,Russafa,L'Eixample,-0.36644,39.46094,16,4,20
-38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,2,13,15
+38,Peris y Valero - Cabo Jubi,Russafa,L'Eixample,-0.37025,39.4594,1,14,15
 39,Peris y Valero - Cuba,Russafa,L'Eixample,-0.37393,39.45785,5,13,19
 40,"Barcas, 11",Sant Francesc,Ciutat Vella,-0.37482,39.47047,0,26,26
 41,Antiguo: General Urrutia - Granada,Montolivet,Quatre Carreres,-0.36478,39.45891,13,7,20
@@ -56,7 +56,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,23,2,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,15,0,15
 57,Alameda - Pintor Monleón,Mestalla,El Pla del Real,-0.35826,39.46448,12,8,20
-58,Plaza España,La Roqueta,Extramurs,-0.38159,39.46622,1,18,20
+58,Plaza España,La Roqueta,Extramurs,-0.38159,39.46622,0,19,20
 59,Baleares - Río Escalona,Penya-Roja,Camins al Grau,-0.35455,39.46309,5,10,15
 60,Baleares - Lebón,Cami Fondo,Camins al Grau,-0.35178,39.46223,2,17,19
 61,Vicent Vidal - Pintor Maella,La Creu del Grau,Camins al Grau,-0.34783,39.46129,19,1,20
@@ -69,7 +69,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 68,Av. Puerto - José Aguilar,Aiora,Camins al Grau,-0.34173,39.4628,18,0,20
 69,Av. Puerto - Serrería,Aiora,Camins al Grau,-0.33872,39.46195,24,0,25
 70,"Colón, 44",El Pla del Remei,L'Eixample,-0.37124,39.46959,0,20,20
-71,Av. Puerto - Plaza Tribunal de les Aigües,El Grau,Poblats Marítims,-0.33353,39.46038,16,2,20
+71,Av. Puerto - Plaza Tribunal de les Aigües,El Grau,Poblats Marítims,-0.33353,39.46038,17,1,20
 72,Ramiro de Maeztu - Peris Brell,Aiora,Camins al Grau,-0.34645,39.46726,12,1,15
 73,Jerónimo Monsoriu - Industria,Aiora,Camins al Grau,-0.34288,39.46626,20,0,20
 74,Plaza San Felipe Neri (Mercado Algirós),Albors,Camins al Grau,-0.35373,39.46995,9,11,20
@@ -79,7 +79,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 78,Aragón - Vicente Sancho Tello,Mestalla,El Pla del Real,-0.35869,39.46995,0,20,20
 79,Aragón - Ernesto Ferrer,Mestalla,El Pla del Real,-0.35724,39.47278,10,10,20
 80,Amadeo de Saboya (frente Ayuntamiento),Mestalla,El Pla del Real,-0.3623,39.47374,0,25,25
-81,Micer Mascó - Rodriguez Fornos,Exposicio,El Pla del Real,-0.36098,39.47513,10,10,20
+81,Micer Mascó - Rodriguez Fornos,Exposicio,El Pla del Real,-0.36098,39.47513,11,9,20
 82,Guillem de Castro (Torres de Quart),El Carme,Ciutat Vella,-0.38391,39.47606,4,10,15
 83,General Elio - Llano del Real,Exposicio,El Pla del Real,-0.36697,39.47759,12,13,25
 84,"Serrería, 67",L'Illa Perduda,Algirós,-0.33523,39.46712,15,0,15
@@ -151,9 +151,9 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 150,Manuel Candela - Rodriguez de Cepeda,Albors,Camins al Grau,-0.35061,39.46772,0,0,0
 151,Jerónimo Monsoriu - Alcalde Cano Coloma,Aiora,Camins al Grau,-0.33712,39.46467,20,0,20
 152,Reina Doña María - Cádiz,Russafa,L'Eixample,-0.37271,39.46093,0,14,15
-153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,4,18,24
+153,Llano de la Zaidía - Doctor Olóriz,Marxalenes,La Saïdia,-0.38059,39.48306,5,17,24
 154,Pescadores - Progreso,Cabanyal-Canyamelar,Poblats Marítims,-0.32955,39.46988,14,1,15
-155,Salamanca - Reina Doña Germana,La Gran Via,L'Eixample,-0.36308,39.46495,6,10,20
+155,Salamanca - Reina Doña Germana,La Gran Via,L'Eixample,-0.36308,39.46495,7,9,20
 156,Puerto Rico - Cuba,Russafa,L'Eixample,-0.37635,39.46096,11,2,15
 157,Pérez Galdós - Marqués de Zenete,Arrancapins,Extramurs,-0.38737,39.46405,2,18,20
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,12,3,15
@@ -176,7 +176,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 175,Juan XXIII - Domingo Gómez,Torrefiel,Rascanya,-0.38271,39.49259,8,7,15
 176,Cno. Moncada - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37885,39.49202,2,17,20
 177,Alcudia de Crespins - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37349,39.49355,4,9,15
-178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,12,8,20
+178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,13,7,20
 179,Av. de la Plata - Zapadores,Montolivet,Quatre Carreres,-0.36643,39.45547,20,3,23
 180,Doctor Waksman - Nieves,En Corts,Quatre Carreres,-0.37068,39.45602,3,16,20
 181,"Zapadores, 23",Montolivet,Quatre Carreres,-0.36819,39.458,5,10,15
@@ -230,7 +230,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 229,Aitana - Florista,Benicalap,Benicalap,-0.39481,39.4931,6,9,16
 230,Poeta Serrano Clavero - General Llorens,Benicalap,Benicalap,-0.38678,39.49475,4,11,15
 231,Alcañiz - Cambrils,Torrefiel,Rascanya,-0.37862,39.49507,8,7,15
-232,San Vicente Paul - Santiago Rusiñol,Sant Llorens,Rascanya,-0.36575,39.49464,13,1,15
+232,San Vicente Paul - Santiago Rusiñol,Sant Llorens,Rascanya,-0.36575,39.49464,14,1,15
 233,San Juan Bosco - Santiago Rusiñol,Els Orriols,Rascanya,-0.36944,39.49716,12,3,15
 234,Plaza Músico Espí,Torrefiel,Rascanya,-0.37364,39.4965,6,9,15
 235,Conde Torrefiel - Cecilio Plá,Torrefiel,Rascanya,-0.3772,39.49805,1,14,15
@@ -259,7 +259,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 258,Pintor Rafael Solves - Jose Soto Mico,Cami Real,Jesús,-0.38914,39.43983,11,4,15
 259,Pio IX - Músico Cabanilles,Cami Real,Jesús,-0.39302,39.44546,13,7,20
 260,Traginers - Pedrapiquers,Vara de Quart,Patraix,-0.40722,39.45956,14,6,20
-261,Plaza Xuquer - Vinalopó,La Vega Baixa,Algirós,-0.35038,39.47668,14,3,19
+261,Plaza Xuquer - Vinalopó,La Vega Baixa,Algirós,-0.35038,39.47668,13,4,19
 262,Tres Forques - Colonia Española de Mexico,La Fontsanta,L'Olivereta,-0.40923,39.46347,7,13,20
 263,Padre Esteban Pernet - Casa Misericordia,La Fontsanta,L'Olivereta,-0.40964,39.46704,1,17,18
 264,Av. del Cid - Marconi,La Llum,L'Olivereta,-0.41443,39.46916,17,3,20
