@@ -51,7 +51,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 50,Autopista del Saler - Antonio Ferrandis (C.C. El Saler),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.35286,39.45332,2,36,40
 51,Moreras (Oceanográfico),Ciutat de les Arts i de les Ciencies,Quatre Carreres,-0.34723,39.45218,3,17,20
 52,Luis García Berlanga Martí - Menorca,Penya-Roja,Camins al Grau,-0.34634,39.45603,23,2,25
-53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,22,3,25
+53,Alameda - Pintor Maella,Penya-Roja,Camins al Grau,-0.34814,39.45676,21,4,25
 54,Plaza de Europa,Penya-Roja,Camins al Grau,-0.35269,39.45978,1,19,20
 55,Francia - Pintor Maella,Penya-Roja,Camins al Grau,-0.34869,39.45934,23,2,25
 56,Francia - Menorca,Penya-Roja,Camins al Grau,-0.34441,39.45842,15,0,15
@@ -159,7 +159,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 158,Doctor Lluch - Virgen del Sufragio,Cabanyal-Canyamelar,Poblats Marítims,-0.32772,39.4667,12,3,15
 159,Francisco Cubells - San José de la Vega,Cabanyal-Canyamelar,Poblats Marítims,-0.33472,39.46345,13,0,17
 160,José María de Haro - Justo y Pastor,L'Illa Perduda,Algirós,-0.33898,39.46734,15,5,20
-161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,15,0,15
+161,Mediterráneo - Plaza Cruz de Cañamelar,Cabanyal-Canyamelar,Poblats Marítims,-0.33173,39.46797,14,1,15
 162,Armada Española - Mariano Cuber,Cabanyal-Canyamelar,Poblats Marítims,-0.3298,39.4636,17,1,19
 163,Paseo Neptuno 32-34,Cabanyal-Canyamelar,Poblats Marítims,-0.3234,39.46444,8,12,20
 164,Pavía - Columbretes,Cabanyal-Canyamelar,Poblats Marítims,-0.32463,39.46846,13,4,17
@@ -173,7 +173,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 172,Pío XII - Campanar,Campanar,Campanar,-0.39335,39.48146,1,19,20
 173,Pío XII - Monestir de Poblet,Campanar,Campanar,-0.39468,39.48454,1,18,20
 174,Monduber - Peset Aleixandre,Benicalap,Benicalap,-0.38665,39.48944,0,19,19
-175,Juan XXIII - Domingo Gómez,Torrefiel,Rascanya,-0.38271,39.49259,8,7,15
+175,Juan XXIII - Domingo Gómez,Torrefiel,Rascanya,-0.38271,39.49259,7,8,15
 176,Cno. Moncada - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37885,39.49202,0,19,20
 177,Alcudia de Crespins - Pedro Patricio Mey,Torrefiel,Rascanya,-0.37349,39.49355,4,9,15
 178,Reig Genovés - Ramón Contreras Mongrell,Els Orriols,Rascanya,-0.37051,39.49222,14,6,20
@@ -206,7 +206,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 205,Nicasio Benlloch - Amics dels Corpus,Benicalap,Benicalap,-0.39309,39.48929,9,14,24
 206,Periodista Gil Sumbiela - Poeta Serrano Clavero,Benicalap,Benicalap,-0.38901,39.49271,0,15,15
 207,"Giorgeta, 64",La Raiosa,Jesús,-0.38191,39.45539,9,6,15
-208,Carteros - Mossen Febrer,La Creu Coberta,Jesús,-0.38858,39.45169,15,5,20
+208,Carteros - Mossen Febrer,La Creu Coberta,Jesús,-0.38858,39.45169,14,6,20
 209,Gaspar Aguilar - Músico Penella,L'Hort de Senabre,Jesús,-0.39328,39.4519,10,7,17
 210,Campos Crespo - Juan de Garay,Favara,Patraix,-0.39672,39.45555,3,12,15
 211,Fray Junípero Serra - Vall d'Uixó,Safranar,Patraix,-0.39776,39.45873,7,8,15
@@ -245,7 +245,7 @@ station,address,neighbourhood,district,lon,lat,bikes_available,docks_free,docks_
 244,Valle de la Ballestera - Pio Baroja,Sant Pau,Campanar,-0.40614,39.47851,13,7,20
 245,Nueve de Octubre - Cieza,Nou Moles,L'Olivereta,-0.40527,39.47213,7,13,20
 246,Tres Cruces - Hospital General,La Fontsanta,L'Olivereta,-0.40651,39.46909,2,18,20
-247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,8,7,15
+247,Tres Cruces - Músico Ayllón,Tres Forques,L'Olivereta,-0.40557,39.46741,7,8,15
 248,Tres Cruces - Jose Maria Mortes Lerma,Vara de Quart,Patraix,-0.40497,39.46284,4,16,20
 249,Tres Cruces - Segunda República Española,Vara de Quart,Patraix,-0.40274,39.45951,6,9,15
 250,Tres Cruces - Pio XI,Sant Isidre,Patraix,-0.40081,39.45635,11,4,15
